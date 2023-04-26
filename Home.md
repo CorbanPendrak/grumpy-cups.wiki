@@ -8,7 +8,7 @@ This journey began with a single photo in a repository by my friend <a href="htt
 This poor little abandoned repository remained stagnant for over a year.
 Out of compassion, I decided to fork and contribute.
 
-As time went on, the original repository was removed, marking the Great Fall.
+As time went on, the original repository was removed, marking the [https://github.com/CorbanPendrak/grumpy-cups/wiki/The-Great-Fall Great Fall].
 However, even after this cataclysmic event my little repository has still remained strong and is continuing to grow.
 
 ## Where we are going
