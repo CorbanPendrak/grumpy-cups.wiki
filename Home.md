@@ -3,12 +3,12 @@
 
 ## What we have been through
 Strangely enough, this repository did not begin under my own benevolent rule.
-This journey began with a single photo in a repository by my friend <a href="https://github.com/samuelseeman">Samuel Seeman</a>.
+This journey began with a single photo in a repository by my friend [[Samuel Seeman]].
 
 This poor little abandoned repository remained stagnant for over a year.
 Out of compassion, I decided to fork and contribute.
 
-As time went on, the original repository was removed, marking the [[Great Fall | https://github.com/CorbanPendrak/grumpy-cups/wiki/The-Great-Fall]].
+As time went on, the original repository was removed, marking the [[Great Fall]].
 However, even after this cataclysmic event my little repository has still remained strong and is continuing to grow.
 
 ## Where we are going
