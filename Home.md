@@ -11,6 +11,8 @@ Out of compassion, I decided to fork and contribute.
 As time went on, the original repository was removed, marking the [[Great Fall]].
 However, even after this cataclysmic event my little repository has still remained strong and is continuing to grow.
 
+Later, on the day of the [[Big 100]], the final links to the original were destroyed with the [[Last of the Cups]].
+
 ## Where we are going
 And so, the future for grumpy-cups is bright!
 
