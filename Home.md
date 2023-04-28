@@ -16,7 +16,7 @@ Later, on the day of the [[Big 100]], the final links to the original were destr
 ## Where we are going
 And so, the future for grumpy-cups is bright!
 
-Occasionally we will add more photos and work on some code.
+Occasionally I will add more photos and work on some code.
 I foresee a great website where the varied internet users can go to vote on the best and worst grumpy cup photos.
 If this works, I may build off this and make different websites for different types of cups and emotions.
 
