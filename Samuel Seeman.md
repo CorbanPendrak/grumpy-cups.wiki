@@ -15,5 +15,6 @@ As mentioned before, Samuel birthed the original repository and added the origin
 ## Interesting Habits
 One of the interesting things about Samuel is that he refers to his original photo as 'cupy'
 
------------------------
-[[Back to main | Home]]
+
+- - -
+Back to the [[Home|Main]] page.
