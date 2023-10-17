@@ -11,4 +11,4 @@ The Great Fall occurred on a normal day near the end of the school year in North
 The exact details are unknown, but it is likely that the parent of the repository, [[Samuel Seeman]], either made the repository private or ended its poor life for good. While we may never know which happened, I will be sure to ask him the next I see him.
 
 - - -
-Back to the [[Home|Main]] page.
+Back to the [[Home]] page.

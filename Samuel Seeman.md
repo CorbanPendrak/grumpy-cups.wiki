@@ -17,4 +17,4 @@ One of the interesting things about Samuel is that he refers to his original pho
 
 
 - - -
-Back to the [[Home|Main]] page.
+Back to the [[Home]] page.
